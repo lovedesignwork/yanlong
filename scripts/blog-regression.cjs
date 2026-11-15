@@ -13,8 +13,8 @@ function load(file, overrides={}) {
  return module.exports;
 }
 const {prepareArticleContent}=load('lib/article-content.ts');
-test('nine selected articles meet text, metadata and exclusive image requirements',()=>{
- assert.deepEqual(manifest.articles.map(a=>a.topic),[1,2,3,4,5,6,7,12,25]);
+test('published article snapshots meet text, metadata and exclusive image requirements',()=>{
+ assert.deepEqual(manifest.articles.map(a=>a.topic),[1,2,3,4,5,6,7,12,25,26,27]);
  const hashes=new Set(), outputs=new Set(), descriptions=new Set();
  for(const post of posts){
   const text=post.content.replace(/<figure\b[\s\S]*?<\/figure>/g,'').replace(/<[^>]+>/g,' ').trim();
@@ -40,7 +40,7 @@ test('nine selected articles meet text, metadata and exclusive image requirement
    else assert(['/menu','/rooms','/reserve','/contact','/story','/blog','/'].includes(href),href);
   }
  }
- assert.equal(hashes.size,28);
+ assert.equal(hashes.size,36);
 });
 test('CMS HTML is sanitized and every contents link resolves',()=>{
  const {html,intro,headings}=prepareArticleContent('<p>Intro<script>alert(1)</script></p><h2>First</h2><p onclick="bad()"><a href="javascript:bad()">Link</a></p><img src="https://example.test/photo.webp" onerror="bad()"><iframe src="https://evil.test"></iframe><h2>First</h2>');

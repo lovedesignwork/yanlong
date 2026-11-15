@@ -374,7 +374,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 .article-prose ol { list-style:decimal; }
 .article-prose li { padding-left:6px; margin:10px 0; }
 .article-prose figure { margin:36px 0 42px; }
-.article-prose figure img { width:auto; max-width:100%; height:auto; display:block; margin-inline:auto; }
+.article-prose figure img { width:100%; max-width:100%; height:auto; display:block; margin-inline:auto; }
 .article-prose figure img[height] { max-height:760px; object-fit:contain; }
 .article-table { overflow-x:auto; margin:28px 0; }
 .article-prose table { border-collapse:collapse; width:100%; font-size:14px; line-height:1.65; }

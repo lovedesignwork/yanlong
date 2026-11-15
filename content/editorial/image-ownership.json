@@ -1022,6 +1022,308 @@
           "localPath": "public/images/blog/what-to-order-at-yan-long-phuket/balanced-cantonese-selection.webp"
         }
       ]
+    },
+    {
+      "topic": 26,
+      "slug": "choosing-chinese-seafood-phuket",
+      "title": "Choosing Chinese Seafood in Phuket: Fish, Prawns, Crab or Lobster?",
+      "seoTitle": "Choosing Chinese Seafood in Phuket: Fish, Prawns, Crab or Lobster?",
+      "meta_description": "Plan a shared Chinese seafood meal with practical questions about fish preparation, shells, portions, pricing and availability at Yan Long in Phuket.",
+      "focus_keyword": "choosing Chinese seafood",
+      "category": "Ordering guides",
+      "images": [
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-steamed-whole-fish-1200-b0d5561f9b490204c066a6fe277c7e98c0d5bab1974842c540fba53ee22f9115.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 127638,
+          "alt": "Whole fish arranged on a white platter with green garnish",
+          "caption": "Whole fish arranged on a white platter with green garnish.",
+          "sourceSha256": "b0d5561f9b490204c066a6fe277c7e98c0d5bab1974842c540fba53ee22f9115",
+          "sourcePath": "public/images/YL2_STEAMFISH_dark_moody_resize.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 26416,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-steamed-whole-fish-480-b0d5561f9b490204c066a6fe277c7e98c0d5bab1974842c540fba53ee22f9115.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/steamed-whole-fish-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 58278,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-steamed-whole-fish-768-b0d5561f9b490204c066a6fe277c7e98c0d5bab1974842c540fba53ee22f9115.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/steamed-whole-fish-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 127638,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-steamed-whole-fish-1200-b0d5561f9b490204c066a6fe277c7e98c0d5bab1974842c540fba53ee22f9115.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/steamed-whole-fish-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/choosing-chinese-seafood-phuket/steamed-whole-fish-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-prawns-on-platter-1200-154c5b06fe3c40a9e7aaacd789bca950e318aa831ce2b285fb12a225790939f6.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 103856,
+          "alt": "Split prawns arranged on a white platter",
+          "caption": "Split prawns arranged on a white platter.",
+          "sourceSha256": "154c5b06fe3c40a9e7aaacd789bca950e318aa831ce2b285fb12a225790939f6",
+          "sourcePath": "public/images/YL2_SHRIMP_dark_moody_resize.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 23502,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-prawns-on-platter-480-154c5b06fe3c40a9e7aaacd789bca950e318aa831ce2b285fb12a225790939f6.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/prawns-on-platter-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 49214,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-prawns-on-platter-768-154c5b06fe3c40a9e7aaacd789bca950e318aa831ce2b285fb12a225790939f6.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/prawns-on-platter-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 103856,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-prawns-on-platter-1200-154c5b06fe3c40a9e7aaacd789bca950e318aa831ce2b285fb12a225790939f6.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/prawns-on-platter-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/choosing-chinese-seafood-phuket/prawns-on-platter-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-crab-sharing-dish-1200-f9b63ca9e35b6b07cee080e23253e97ea07ba8badec9192775814de089d91731.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 100392,
+          "alt": "Crab served on a round white plate",
+          "caption": "Crab served on a round white plate.",
+          "sourceSha256": "f9b63ca9e35b6b07cee080e23253e97ea07ba8badec9192775814de089d91731",
+          "sourcePath": "public/images/YL2_CRAB_dark_moody_resize.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 22416,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-crab-sharing-dish-480-f9b63ca9e35b6b07cee080e23253e97ea07ba8badec9192775814de089d91731.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/crab-sharing-dish-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 47434,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-crab-sharing-dish-768-f9b63ca9e35b6b07cee080e23253e97ea07ba8badec9192775814de089d91731.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/crab-sharing-dish-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 100392,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-crab-sharing-dish-1200-f9b63ca9e35b6b07cee080e23253e97ea07ba8badec9192775814de089d91731.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/crab-sharing-dish-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/choosing-chinese-seafood-phuket/crab-sharing-dish-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-lobster-platter-1200-3b77fcbb757269383b01bb64f7e16119f37b0fa8f89fe83f9d9db79d3fa60d74.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 115598,
+          "alt": "Split lobster with vegetables on a white platter",
+          "caption": "Split lobster with vegetables on a white platter.",
+          "sourceSha256": "3b77fcbb757269383b01bb64f7e16119f37b0fa8f89fe83f9d9db79d3fa60d74",
+          "sourcePath": "public/images/YL2_LOBSTER_dark_moody_resize.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 27928,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-lobster-platter-480-3b77fcbb757269383b01bb64f7e16119f37b0fa8f89fe83f9d9db79d3fa60d74.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/lobster-platter-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 55356,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-lobster-platter-768-3b77fcbb757269383b01bb64f7e16119f37b0fa8f89fe83f9d9db79d3fa60d74.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/lobster-platter-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 115598,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-choosing-chinese-seafood-phuket-lobster-platter-1200-3b77fcbb757269383b01bb64f7e16119f37b0fa8f89fe83f9d9db79d3fa60d74.webp",
+              "localPath": "public/images/blog/choosing-chinese-seafood-phuket/lobster-platter-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/choosing-chinese-seafood-phuket/lobster-platter-1200.webp"
+        }
+      ]
+    },
+    {
+      "topic": 27,
+      "slug": "lazy-susan-chinese-dining-guide",
+      "title": "How to Share a Chinese Meal Around a Lazy Susan",
+      "seoTitle": "How to Share a Chinese Meal Around a Lazy Susan",
+      "meta_description": "A practical guide to sharing dishes around a lazy Susan: when to turn, how to serve, where to keep cups and what to ask when dining at Yan Long.",
+      "focus_keyword": "Chinese dining etiquette",
+      "category": "Dining guides",
+      "images": [
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-shared-round-table-1200-88e2191d8c65951f553b003b75b90afe2d4ea7acdaf9eac9f9f2ed1453a07fa6.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 123548,
+          "alt": "Shared dishes and bamboo steamers on a round dining table",
+          "caption": "Shared dishes and bamboo steamers on a round dining table.",
+          "sourceSha256": "88e2191d8c65951f553b003b75b90afe2d4ea7acdaf9eac9f9f2ed1453a07fa6",
+          "sourcePath": "public/images/CU06_lazySusan_overhead_H.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 31570,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-shared-round-table-480-88e2191d8c65951f553b003b75b90afe2d4ea7acdaf9eac9f9f2ed1453a07fa6.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/shared-round-table-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 64072,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-shared-round-table-768-88e2191d8c65951f553b003b75b90afe2d4ea7acdaf9eac9f9f2ed1453a07fa6.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/shared-round-table-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 123548,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-shared-round-table-1200-88e2191d8c65951f553b003b75b90afe2d4ea7acdaf9eac9f9f2ed1453a07fa6.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/shared-round-table-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/shared-round-table-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-passing-shared-dishes-1200-55bea3b7c8df2abc8949a09c1cc89f7d0f9cb0c017013a2bbcc61e892cb74977.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 91836,
+          "alt": "Hands reaching toward shared dishes on a glass turntable",
+          "caption": "Hands reaching toward shared dishes on a glass turntable.",
+          "sourceSha256": "55bea3b7c8df2abc8949a09c1cc89f7d0f9cb0c017013a2bbcc61e892cb74977",
+          "sourcePath": "public/images/CU07_family_hands_lazySusan_H.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 28244,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-passing-shared-dishes-480-55bea3b7c8df2abc8949a09c1cc89f7d0f9cb0c017013a2bbcc61e892cb74977.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/passing-shared-dishes-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 53510,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-passing-shared-dishes-768-55bea3b7c8df2abc8949a09c1cc89f7d0f9cb0c017013a2bbcc61e892cb74977.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/passing-shared-dishes-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 91836,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-passing-shared-dishes-1200-55bea3b7c8df2abc8949a09c1cc89f7d0f9cb0c017013a2bbcc61e892cb74977.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/passing-shared-dishes-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/passing-shared-dishes-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-chopsticks-and-steamers-1200-16314258c47995803ad1e820d511da551262c0ffad18340fe9b5d6f768085292.webp",
+          "width": 1200,
+          "height": 805,
+          "bytes": 76392,
+          "alt": "Diners using chopsticks around bamboo steamers",
+          "caption": "Diners using chopsticks around bamboo steamers.",
+          "sourceSha256": "16314258c47995803ad1e820d511da551262c0ffad18340fe9b5d6f768085292",
+          "sourcePath": "public/images/CU01_business_hands_chopsticks_H.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 322,
+              "bytes": 24080,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-chopsticks-and-steamers-480-16314258c47995803ad1e820d511da551262c0ffad18340fe9b5d6f768085292.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/chopsticks-and-steamers-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 515,
+              "bytes": 43350,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-chopsticks-and-steamers-768-16314258c47995803ad1e820d511da551262c0ffad18340fe9b5d6f768085292.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/chopsticks-and-steamers-768.webp"
+            },
+            {
+              "width": 1200,
+              "height": 805,
+              "bytes": 76392,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-chopsticks-and-steamers-1200-16314258c47995803ad1e820d511da551262c0ffad18340fe9b5d6f768085292.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/chopsticks-and-steamers-1200.webp"
+            }
+          ],
+          "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/chopsticks-and-steamers-1200.webp"
+        },
+        {
+          "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-tea-at-the-table-848-2e64d75fe25484ce6fc82cbf494b2355fa04715fa57a4057efb530b878371c20.webp",
+          "width": 848,
+          "height": 1264,
+          "bytes": 75948,
+          "alt": "Tea being poured into a small cup at a dining table",
+          "caption": "Tea being poured into a small cup at a dining table.",
+          "sourceSha256": "2e64d75fe25484ce6fc82cbf494b2355fa04715fa57a4057efb530b878371c20",
+          "sourcePath": "public/images/CU02_tea_pour_green_room_P.jpg",
+          "generated": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 715,
+              "bytes": 35158,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-tea-at-the-table-480-2e64d75fe25484ce6fc82cbf494b2355fa04715fa57a4057efb530b878371c20.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/tea-at-the-table-480.webp"
+            },
+            {
+              "width": 768,
+              "height": 1145,
+              "bytes": 64322,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-tea-at-the-table-768-2e64d75fe25484ce6fc82cbf494b2355fa04715fa57a4057efb530b878371c20.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/tea-at-the-table-768.webp"
+            },
+            {
+              "width": 848,
+              "height": 1264,
+              "bytes": 75948,
+              "url": "https://crhzxvbubvyachauomlx.supabase.co/storage/v1/object/public/blog-images/yanlong-lazy-susan-chinese-dining-guide-tea-at-the-table-848-2e64d75fe25484ce6fc82cbf494b2355fa04715fa57a4057efb530b878371c20.webp",
+              "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/tea-at-the-table-848.webp"
+            }
+          ],
+          "localPath": "public/images/blog/lazy-susan-chinese-dining-guide/tea-at-the-table-848.webp"
+        }
+      ]
     }
   ]
 }
