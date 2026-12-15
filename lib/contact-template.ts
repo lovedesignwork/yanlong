@@ -106,11 +106,11 @@ export function contactToHtml(d: ContactData): string {
         <tr><td style="padding:48px 0 0 0">
           <table role="presentation" cellpadding="0" cellspacing="0">
             <tr><td style="background:#5b1e5a;padding:14px 26px">
-              <a href="mailto:${escape(d.email)}?subject=Re:%20${encodeURIComponent(d.inquiryType)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Reply to Sender →</a>
+              <a href="mailto:${escape(d.email)}?subject=Re:%20${encodeURIComponent(d.inquiryType)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Reply to Sender</a>
             </td>
             <td style="width:14px"></td>
             <td style="background:#aa8c30;padding:14px 26px">
-              <a href="tel:${escape(d.phone)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Call Sender →</a>
+              <a href="tel:${escape(d.phone)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Call Sender</a>
             </td></tr>
           </table>
         </td></tr>

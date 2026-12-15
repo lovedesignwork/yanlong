@@ -1,4 +1,5 @@
 "use server";
+import { isValidPhoneNumber } from "react-phone-number-input";
 
 import { sendEmail } from "@/lib/email";
 import { insertContact } from "@/lib/supabase";
@@ -26,6 +27,7 @@ function mapInquiryType(raw: string): string {
 
 export type ContactActionState = {
   ok: boolean;
+  accepted?: boolean;
   message: string;
   errors?: Partial<Record<keyof ContactData, string>>;
 };
@@ -48,8 +50,7 @@ const CONTACT_TO: string[] = (
   .map((s) => s.trim())
   .filter(Boolean);
 
-const CONTACT_BCC = process.env.CONTACT_BCC
-  ?.split(",")
+const CONTACT_BCC = process.env.CONTACT_BCC?.split(",")
   .map((s) => s.trim())
   .filter(Boolean);
 
@@ -82,7 +83,8 @@ export async function submitContact(
   if (!data.fullName) errors.fullName = "Please enter your name";
   if (!data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
     errors.email = "Please enter a valid email";
-  if (!data.phone) errors.phone = "Please enter a phone number";
+  if (!data.phone?.startsWith("+") || !isValidPhoneNumber(data.phone))
+    errors.phone = "Enter a valid phone number with country code";
   if (!data.message || data.message.length < 10)
     errors.message = "Please write a message of at least 10 characters";
 
@@ -108,10 +110,6 @@ export async function submitContact(
     country: data.country,
   });
 
-  console.log(
-    `[contact] DB result: ${JSON.stringify(dbResult)} — payload from ${data.email}`,
-  );
-
   // 2. Email as a backup channel.
   const emailResult = await sendEmail({
     to: CONTACT_TO,
@@ -121,23 +119,6 @@ export async function submitContact(
     html: contactToHtml(data),
     text: contactToText(data),
   });
-
-  console.log(
-    `[contact] Email result: ${JSON.stringify(emailResult)} — to ${CONTACT_TO.join(",")}`,
-  );
-
-  // 3. Send a confirmation copy to the sender (best-effort).
-  const confirmResult = await sendEmail({
-    to: data.email,
-    subject: `Yan Long — We received your message`,
-    html: contactConfirmToHtml(data),
-    text: contactConfirmToText(data),
-    replyTo: CONTACT_TO[0],
-  });
-
-  console.log(
-    `[contact] Sender confirm result: ${JSON.stringify(confirmResult)} — to ${data.email}`,
-  );
 
   if (!dbResult.ok && !emailResult.ok) {
     console.error(
@@ -150,8 +131,18 @@ export async function submitContact(
     };
   }
 
+  // 3. Send a confirmation copy to the sender (best-effort).
+  await sendEmail({
+    to: data.email,
+    subject: `Yan Long — We received your message`,
+    html: contactConfirmToHtml(data),
+    text: contactConfirmToText(data),
+    replyTo: CONTACT_TO[0],
+  });
+
   return {
     ok: true,
+    accepted: dbResult.ok || emailResult.transport === "resend",
     message:
       "Thank you. Your message has been sent to our team — we will reply within one business day.",
   };

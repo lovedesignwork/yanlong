@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   title: { absolute: 'The Yan Long Journal | Food, Dining & Gatherings' },
   description: 'Stories from the table: explore Chinese dishes, dim sum lunches, private dining and celebrations at Yan Long in Phuket Old Town.',
   alternates: { canonical: '/blog' },
-  openGraph: { title: 'The Yan Long Journal', description: 'Chinese food, thoughtful gatherings and a little inspiration for your next meal.', url: abs('/blog'), type: 'website', images: [{ url: abs('/images/blog/peking-duck-phuket/signature-peking-duck.webp'), width: 1106, height: 1082 }] },
-  twitter: { card: 'summary_large_image', title: 'The Yan Long Journal', description: 'Chinese food and thoughtful gatherings in Phuket Old Town.', images: [abs('/images/blog/peking-duck-phuket/signature-peking-duck.webp')] },
+  openGraph: { title: 'The Yan Long Journal', description: 'Chinese food, thoughtful gatherings and a little inspiration for your next meal.', url: abs('/blog'), type: 'website', images: [abs('/images/yan-long-phuket.jpg')] },
+  twitter: { card: 'summary_large_image', title: 'The Yan Long Journal', description: 'Chinese food and thoughtful gatherings in Phuket Old Town.', images: [abs('/images/yan-long-phuket.jpg')] },
 };
 export default async function BlogPage() {
   const posts = await getPublishedPosts();

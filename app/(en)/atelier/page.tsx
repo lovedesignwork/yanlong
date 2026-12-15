@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Feature } from "@/components/Feature";
 import { Atelier } from "@/components/Atelier";
 import { Stats } from "@/components/Stats";
@@ -6,12 +6,7 @@ import { Reserve } from "@/components/Reserve";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "The Atelier — Bold Flavors, Authentic Recipes",
-  description:
-    "The kitchen at Yan Long. Authentic Cantonese cooking and the Best Peking Duck in Thailand, crafted with care. Three quiet inheritances: wok hei, the hand, and patience.",
-  alternates: { canonical: "/atelier" },
-};
+export const metadata = pageMeta("/atelier");
 
 export default function AtelierPage() {
   return (
@@ -56,7 +51,7 @@ export default function AtelierPage() {
               margin: "0 auto",
             }}
           >
-            Bold{" "}
+            Cantonese{" "}
             <em
               style={{
                 fontStyle: "italic",
@@ -66,7 +61,7 @@ export default function AtelierPage() {
             >
               flavors,
             </em>
-            <br />
+            {" "}<br />
             authentic{" "}
             <span style={{ color: "var(--gold)" }}>recipes.</span>
           </h1>

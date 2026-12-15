@@ -10,6 +10,6 @@ export function BlogCards({ posts }: { posts: BlogPost[] }) {
     <p className="blog-category">{articleCategory(post)}</p>
     <h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3>
     <p className="blog-excerpt">{post.excerpt}</p>
-    <Link href={`/blog/${post.slug}`} className="blog-read" aria-label={`Read ${post.title}`}>Read the story <span aria-hidden="true">↗</span></Link>
+    <Link href={`/blog/${post.slug}`} className="blog-read" aria-label={`Read ${post.title}`}>Read the story</Link>
   </article>)}</div>;
 }

@@ -63,12 +63,11 @@ export function Feature() {
                 letterSpacing: "-0.01em",
               }}
             >
-              "Renowned for serving the
+              Crisp skin, tender meat.
               <br />
               <span style={{ color: "var(--gold)" }}>
-                Best Peking Duck in Thailand.
+                Our Peking duck.
               </span>
-              "
             </h3>
             <p
               style={{
@@ -80,11 +79,7 @@ export function Feature() {
               }}
             >
               Yan Long Chinese Restaurant sits on the first floor of the
-              prestigious Royal Phuket City Hotel, in the heart of Phuket Old
-              Town. Our kitchen offers an authentic taste of China — an
-              exquisite selection of traditional dishes, prepared by chefs who
-              follow time-honored cooking methods passed down through
-              generations.
+              Royal Phuket City Hotel, 154 Phang-Nga Road, near Phuket Old Town. Join us for a <a className="inline-link" href="/dim-sum">dim sum lunch</a> or gather around a whole roast duck for dinner.
             </p>
             <p
               style={{
@@ -95,11 +90,7 @@ export function Feature() {
                 fontWeight: 300,
               }}
             >
-              From classic dim sum to slow-simmered broths and rich, savory
-              stir-fries — and our signature Peking duck, roasted to perfection
-              for crispy skin and tender meat — every plate is crafted with
-              precision, preserving the true flavors of classic Chinese
-              heritage.
+              Start with a piece of roast skin wrapped in a thin pancake. For the rest of the table, try honey-glazed char siu and whole grouper with sweet and sour sauce. <a className="inline-link" href="/menu">See dishes and prices</a>.
             </p>
             <div
               style={{

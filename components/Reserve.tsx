@@ -112,7 +112,8 @@ export function Reserve() {
           </div>
 
           <div style={{ marginTop: 40, display: "flex", gap: 14, flexWrap: "wrap" }}>
-            <a href={`tel:${HOUSE.phone.replace(/-/g, "")}`} className="btn btn-g">
+            <a href="/reserve" className="btn btn-g">Request a table</a>
+            <a href="tel:+66611729697" className="btn btn-g">
               Call · {HOUSE.phone}
             </a>
           </div>
@@ -136,7 +137,7 @@ export function Reserve() {
           >
             <EditorialImage
               src={SIGNATURE_PLATES[0].image}
-              alt="Peking Duck at Yan Long — Best Peking Duck in Thailand"
+              alt="Peking Duck at Yan Long in Phuket Town"
               sizes="(max-width: 768px) 100vw, 33vw"
             />
           </div>
@@ -163,7 +164,7 @@ export function Reserve() {
               fontWeight: 500,
             }}
           >
-            {HOUSE.award}
+            ฿{SIGNATURE_PLATES[0].priceTHB.toLocaleString("en-US")}
           </div>
           <p
             style={{
@@ -175,11 +176,10 @@ export function Reserve() {
             }}
           >
             Brined and air-dried for two days, then roasted to perfection —
-            crispy skin, tender meat. Pre-order recommended; advance notice of
-            forty-five minutes from the kitchen.
+            crispy skin, tender meat. Call ahead to check availability and timing.
           </p>
-          <a href={`tel:${HOUSE.phone.replace(/-/g, "")}`} className="btn btn-g">
-            Pre-order the Duck →
+          <a href="tel:+66611729697" className="btn btn-g">
+            Call to pre-order
           </a>
         </div>
       </div>

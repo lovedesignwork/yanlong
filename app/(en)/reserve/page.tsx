@@ -1,15 +1,11 @@
-import type { Metadata } from "next";
+import { pageMeta, mapUrl } from "@/lib/seo";
 import { Reserve } from "@/components/Reserve";
 import { BookingForm } from "@/components/BookingForm";
 import { HOUSE } from "@/lib/content";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Reserve a Table",
-  description: `Reserve a table at Yan Long, Royal Phuket City Hotel. Open daily 11:00–22:00. Concierge ${HOUSE.phone} · LINE ${HOUSE.line}.`,
-  alternates: { canonical: "/reserve" },
-};
+export const metadata = pageMeta("/reserve");
 
 export default function ReservePage() {
   return (
@@ -93,7 +89,7 @@ export default function ReservePage() {
             }}
           >
             Tell us when you would like to dine and how many guests will join
-            you. Our concierge will confirm by email or phone within two hours.
+            you. Your table is reserved once the team confirms by email or phone.
           </p>
         </div>
       </section>
@@ -144,10 +140,11 @@ export default function ReservePage() {
                 Prefer to call?
               </h3>
               <div style={{ display: "grid", gap: 22, marginBottom: 36 }}>
-                <Detail k="Phone" v={HOUSE.phone} href={`tel:${HOUSE.phone.replace(/-/g, "")}`} />
-                <Detail k="LINE" v={HOUSE.line} />
+                <Detail k="Phone" v={HOUSE.phone} href="tel:+66611729697" />
+                <Detail k="LINE" v={HOUSE.line} href="https://line.me/R/ti/p/@yanlong" />
+                <Detail k="Directions" v="Open Google Maps" href={mapUrl} />
                 <Detail k="Hours" v={HOUSE.hours.daily} />
-                <Detail k="Last Order" v="8:00 PM" />
+                <Detail k="Last Order" v="21:30" />
                 <Detail k="Address" v={`${HOUSE.address.line1}\n${HOUSE.address.line2}`} />
               </div>
               <p
@@ -160,8 +157,7 @@ export default function ReservePage() {
                   letterSpacing: "0.01em",
                 }}
               >
-                Walk-ins welcome, should there be a seat. Private rooms confirmed
-                within two hours of request.
+                Walk-ins welcome, should there be a seat. Please check private room availability and minimum spend with the team.
               </p>
             </aside>
 

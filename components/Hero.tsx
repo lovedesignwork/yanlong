@@ -14,20 +14,19 @@ const PARCHMENT_HALO_STRONG =
 
 export function Hero() {
   return (
-    <section
+    <section className="home-cover"
       style={{
         position: "relative",
         display: "flex",
         alignItems: "center",
-        overflow: "hidden",
+
         padding: "100px 0 110px",
       }}
     >
       {/* ============ FULL-BLEED BACKGROUND IMAGE (LCP) ============ */}
       <Image
         src="/images/main-image.jpg"
-        alt=""
-        aria-hidden="true"
+        alt="Families sharing a meal in the main dining room at Yan Long"
         fill
         priority
         sizes="100vw"
@@ -69,7 +68,7 @@ export function Hero() {
       >
         <div style={{ maxWidth: 580 }}>
           <div className="kicker kicker-rule" style={{ marginBottom: 28 }}>
-            Yan Long · Royal Phuket City
+            Royal Phuket City Hotel · First floor
           </div>
           <h1
             className="h1-hero"
@@ -84,7 +83,8 @@ export function Hero() {
               textShadow: PARCHMENT_HALO_STRONG,
             }}
           >
-            Food
+            <span className="hero-identity">Yan Long Chinese Restaurant in Phuket Town</span>{" "}
+            Food{" "}
             <br />
             <em
               style={{
@@ -118,22 +118,22 @@ export function Hero() {
                 textShadow: PARCHMENT_HALO,
               }}
             >
-              Authentic Cantonese cuisine in Phuket Old Town.
+              Cantonese cooking in Phuket Town.
               <br />
-              Home of the Best Peking Duck in Thailand.
+              Dim sum for lunch, Peking duck to share.
             </p>
             <p
               style={{
                 fontFamily: "var(--font-serif)",
-                fontSize: 16,
+                fontSize: 18,
                 letterSpacing: "0.02em",
-                color: "var(--gold)",
+                color: "var(--ink)",
                 fontStyle: "italic",
                 fontWeight: 400,
                 textShadow: PARCHMENT_HALO,
               }}
             >
-              "Authentic Flavors, Timeless Tradition."
+              Open daily 11:00–22:00 · Dim sum 11:00–14:00
             </p>
           </div>
 
@@ -150,7 +150,7 @@ export function Hero() {
               Reserve a Table
             </Link>
             <Link href="/menu" className="btn btn-o">
-              View the Menu →
+              View the Menu
             </Link>
           </div>
         </div>

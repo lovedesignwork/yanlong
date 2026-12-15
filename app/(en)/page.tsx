@@ -1,3 +1,5 @@
+import { pageMeta } from "@/lib/pages";
+export const metadata = pageMeta("/");
 import { LatestArticles } from "@/components/LatestArticles";
 import { Hero } from "@/components/Hero";
 import { Feature } from "@/components/Feature";

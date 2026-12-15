@@ -1,7 +1,4 @@
-/**
- * Email transport. Uses Resend in production, falls back to console.log in dev
- * when RESEND_API_KEY is missing — so the form is testable out of the box.
- */
+// Server-only email transport. Never log guest details.
 import { Resend } from "resend";
 
 export type SendArgs = {
@@ -21,18 +18,8 @@ export async function sendEmail(args: SendArgs): Promise<SendResult> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.RESERVATION_FROM ?? "Yan Long <onboarding@resend.dev>";
 
-  // Dev fallback — log to terminal so the form is fully testable without an API key
   if (!apiKey || apiKey.startsWith("re_xxxx")) {
-    console.log("\n========== [email:dev-fallback] ==========");
-    console.log(`From:    ${from}`);
-    console.log(`To:      ${Array.isArray(args.to) ? args.to.join(", ") : args.to}`);
-    if (args.bcc) console.log(`BCC:     ${Array.isArray(args.bcc) ? args.bcc.join(", ") : args.bcc}`);
-    if (args.replyTo) console.log(`ReplyTo: ${args.replyTo}`);
-    console.log(`Subject: ${args.subject}`);
-    console.log("------------------------------------------");
-    console.log(args.text);
-    console.log("==========================================\n");
-    return { ok: true, transport: "console" };
+    return { ok: false, error: "Email transport unavailable", transport: "console" };
   }
 
   try {

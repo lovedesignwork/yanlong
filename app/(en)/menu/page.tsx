@@ -1,15 +1,10 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Collection } from "@/components/Collection";
 import { Reserve } from "@/components/Reserve";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema, menuSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Menu — Authentic Chinese in Phuket",
-  description:
-    "From classic dim sum to slow-simmered broths and rich stir-fries — and our signature Peking duck, Best in Thailand. Authentic Chinese flavors, crafted with care.",
-  alternates: { canonical: "/menu" },
-};
+export const metadata = pageMeta("/menu");
 
 export default function MenuPage() {
   return (
@@ -65,7 +60,7 @@ export default function MenuPage() {
               margin: "0 auto",
             }}
           >
-            Authentic{" "}
+            Our{" "}
             <em
               style={{
                 fontStyle: "italic",
@@ -75,9 +70,9 @@ export default function MenuPage() {
             >
               Chinese
             </em>{" "}
-            <span style={{ color: "var(--gold)" }}>flavors,</span>
-            <br />
-            crafted with care.
+            <span style={{ color: "var(--gold)" }}>menu</span>
+            {" "}<br />
+            in Phuket Town.
           </h1>
           <div
             style={{
@@ -103,10 +98,7 @@ export default function MenuPage() {
               fontWeight: 300,
             }}
           >
-            From the comforting warmth of hand-folded dim sum to our signature
-            Peking duck — the Best in Thailand — every plate celebrates authentic
-            Cantonese tradition. Crafted with fresh local ingredients, served with
-            care. The full carte is presented at table.
+            Choose from six signature dishes below. The full menu is available at the restaurant. For <a className="inline-link" href="/dim-sum">dim sum</a>, join us between 11:00 and 14:00. For a <a className="inline-link" href="/rooms">family banquet</a>, ask about group menus and advance orders.
           </p>
         </div>
       </section>

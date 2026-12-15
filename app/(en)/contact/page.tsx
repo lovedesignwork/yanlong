@@ -1,15 +1,11 @@
-import type { Metadata } from "next";
+import { pageMeta, mapUrl } from "@/lib/seo";
 import { ContactForm } from "@/components/ContactForm";
 import { Reserve } from "@/components/Reserve";
 import { HOUSE } from "@/lib/content";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: `Get in touch with Yan Long, Royal Phuket City Hotel. Concierge ${HOUSE.phone} · LINE ${HOUSE.line}. For private functions, weddings, press and general inquiries.`,
-  alternates: { canonical: "/contact" },
-};
+export const metadata = pageMeta("/contact");
 
 const PRIMARY_EMAIL = "yanlong@royalphuketcity.com";
 
@@ -157,15 +153,16 @@ export default function ContactPage() {
                 <Detail
                   k="Phone"
                   v={HOUSE.phone}
-                  href={`tel:${HOUSE.phone.replace(/-/g, "")}`}
+                  href="tel:+66611729697"
                 />
-                <Detail k="LINE" v={HOUSE.line} />
+                <Detail k="LINE" v={HOUSE.line} href="https://line.me/R/ti/p/@yanlong" />
+                <Detail k="Directions" v="Open Google Maps" href={mapUrl} />
                 <Detail k="Hours" v={HOUSE.hours.daily} />
                 <Detail
                   k="Address"
                   v={`${HOUSE.address.line1}\n${HOUSE.address.line2}`}
                 />
-                <Detail k="Social" v="Facebook · Instagram" />
+                <Detail k="Dim sum" v="Daily · 11:00–14:00" href="/dim-sum" />
               </div>
               <p
                 style={{

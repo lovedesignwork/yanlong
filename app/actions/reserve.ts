@@ -1,4 +1,6 @@
 "use server";
+import { isValidPhoneNumber } from "react-phone-number-input";
+import { phuketNow, slots, validDate } from "@/lib/booking";
 
 import { sendEmail } from "@/lib/email";
 import { insertReservation } from "@/lib/supabase";
@@ -12,6 +14,7 @@ import {
 
 export type ReserveActionState = {
   ok: boolean;
+  accepted?: boolean;
   message: string;
   errors?: Partial<Record<keyof ReservationData, string>>;
 };
@@ -32,8 +35,7 @@ const RESERVATION_TO: string[] = (
   .map((s) => s.trim())
   .filter(Boolean);
 
-const RESERVATION_BCC = process.env.RESERVATION_BCC
-  ?.split(",")
+const RESERVATION_BCC = process.env.RESERVATION_BCC?.split(",")
   .map((s) => s.trim())
   .filter(Boolean);
 
@@ -77,22 +79,25 @@ export async function submitReservation(
   };
 
   const errors: Partial<Record<keyof ReservationData, string>> = {};
-  if (!data.date) errors.date = "Please choose a date";
-  if (!data.time) errors.time = "Please choose a time";
-  if (!data.guests || Number(data.guests) < 1)
-    errors.guests = "Please enter party size";
+  const now = phuketNow();
+  if (!validDate(data.date) || data.date < now.date)
+    errors.date = "Choose today or later";
+  if (
+    !slots.includes(data.time) ||
+    (data.date === now.date && data.time <= now.time)
+  )
+    errors.time = "Choose an available time in Phuket";
+  if (
+    !Number.isInteger(Number(data.guests)) ||
+    Number(data.guests) < 1 ||
+    Number(data.guests) > 100
+  )
+    errors.guests = "Enter 1 to 100 guests";
   if (!data.fullName) errors.fullName = "Please enter your name";
   if (!data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
     errors.email = "Please enter a valid email";
-  if (!data.phone) errors.phone = "Please enter a phone number";
-
-  // Date must be today or future
-  if (data.date) {
-    const picked = new Date(data.date);
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-    if (picked < today) errors.date = "Date must be today or later";
-  }
+  if (!data.phone?.startsWith("+") || !isValidPhoneNumber(data.phone))
+    errors.phone = "Enter a valid phone number with country code";
 
   if (Object.keys(errors).length > 0) {
     return {
@@ -125,10 +130,6 @@ export async function submitReservation(
     special_requests: data.requests,
   });
 
-  console.log(
-    `[reserve] DB result: ${JSON.stringify(dbResult)} — payload from ${data.email}`,
-  );
-
   // 2. Email as a backup channel (fires whenever RESEND_API_KEY is set).
   const emailResult = await sendEmail({
     to: RESERVATION_TO,
@@ -139,25 +140,6 @@ export async function submitReservation(
     text: reservationToText(data),
   });
 
-  console.log(
-    `[reserve] Email result: ${JSON.stringify(emailResult)} — to ${RESERVATION_TO.join(",")}`,
-  );
-
-  // 3. Send a confirmation copy to the guest. We do not block the form on this
-  //    — the booking is already saved and the team is notified. Best-effort.
-  const confirmResult = await sendEmail({
-    to: data.email,
-    subject: `Yan Long — Your reservation request for ${dateLong}`,
-    html: reservationConfirmToHtml(data),
-    text: reservationConfirmToText(data),
-    replyTo: RESERVATION_TO[0],
-  });
-
-  console.log(
-    `[reserve] Guest confirm result: ${JSON.stringify(confirmResult)} — to ${data.email}`,
-  );
-
-  // Success if EITHER channel delivered. DB is primary, email is backup.
   if (!dbResult.ok && !emailResult.ok) {
     console.error(
       `[reserve] BOTH channels failed — db: ${dbResult.error}, email: ${emailResult.ok ? "ok" : emailResult.error}`,
@@ -169,10 +151,20 @@ export async function submitReservation(
     };
   }
 
+  // 3. Send a confirmation copy to the guest. We do not block the form on this
+  //    — the booking is already saved and the team is notified. Best-effort.
+  await sendEmail({
+    to: data.email,
+    subject: `Yan Long — Your reservation request for ${dateLong}`,
+    html: reservationConfirmToHtml(data),
+    text: reservationConfirmToText(data),
+    replyTo: RESERVATION_TO[0],
+  });
+
   return {
     ok: true,
+    accepted: dbResult.ok || emailResult.transport === "resend",
     message:
-      "Thank you. Your reservation request has been sent to our concierge — we will confirm by email or phone within two hours.",
+      "Thank you. We received your request. Please wait for the team to confirm your table by email or phone.",
   };
 }
-

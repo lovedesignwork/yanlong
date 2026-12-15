@@ -6,7 +6,7 @@ export async function LatestArticles() {
   if (!posts.length) return null;
   return <section className="latest-articles" aria-labelledby="latest-title"><div className="container-maison">
     <div className="blog-section-heading"><div><p className="kicker kicker-rule">The Yan Long Journal</p><h2 id="latest-title">More to <em>savour.</em></h2></div>
-      <Link href="/blog" className="blog-read">Explore the blog <span aria-hidden="true">↗</span></Link></div>
+      <Link href="/blog" className="blog-read">Explore the blog</Link></div>
     <BlogCards posts={posts} />
   </div></section>;
 }

@@ -1,3 +1,4 @@
+import { Plus } from "lucide-react";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -15,8 +16,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = abs(`/blog/${post.slug}`);
   return {
     title: { absolute: post.title }, description: post.meta_description, alternates: { canonical: url },
-    openGraph: { title: post.title, description: post.meta_description, type: 'article', url, images: [{ url: post.featured_image, alt: post.featured_image_alt }] },
-    twitter: { card: 'summary_large_image', title: post.title, description: post.meta_description, images: [post.featured_image] },
+    openGraph: { title: post.title, description: post.meta_description, type: 'article', url, images: [abs('/images/yan-long-phuket.jpg')] },
+    twitter: { card: 'summary_large_image', title: post.title, description: post.meta_description, images: [abs('/images/yan-long-phuket.jpg')] },
   };
 }
 export default async function ArticlePage({ params }: Props) {
@@ -30,7 +31,7 @@ export default async function ArticlePage({ params }: Props) {
     <JsonLd data={[
       breadcrumbSchema([{name:'Home',path:'/'},{name:'Blog',path:'/blog'},{name:post.title,path:`/blog/${post.slug}`}]),
       { '@context':'https://schema.org', '@type':'BlogPosting', '@id':`${url}#article`, url, headline:post.title,
-        description:post.meta_description, image:[post.featured_image], inLanguage:'en', mainEntityOfPage:{'@type':'WebPage','@id':url},
+        description:post.meta_description, image:[abs(post.featured_image)], inLanguage:'en', mainEntityOfPage:{'@type':'WebPage','@id':url},
         author:{'@type':'Organization',name:'Yan Long',url:SITE_URL}, publisher:{'@id':`${SITE_URL}/#restaurant`}, articleSection:articleCategory(post) },
     ]} />
     <article>
@@ -43,13 +44,13 @@ export default async function ArticlePage({ params }: Props) {
         {hero?.caption && <figcaption>{hero.caption}</figcaption>}
       </figure>
       <div className="article-reading">
-        <details className="article-toc"><summary>In this article <span aria-hidden="true">+</span></summary>
+        <details className="article-toc"><summary>In this article <Plus aria-hidden size={20}/></summary>
           <ol>{headings.map(heading => <li key={heading.id}><a href={`#${heading.id}`}>{heading.title}</a></li>)}</ol>
         </details>
         <div className="article-prose" dangerouslySetInnerHTML={{__html:html}} />
-        <aside className="article-booking"><p className="kicker">Bring your appetite</p><h2>A place at our table.</h2><p>Plan your next meal with Yan Long in Phuket Old Town.</p><Link href="/reserve" className="btn btn-p">Request a table</Link></aside>
+        <aside className="article-booking"><div className="paths"><Link href="/menu">Menu &amp; prices</Link><Link href="/rooms">Private dining</Link><Link href="/dim-sum">Dim sum hours</Link></div><p className="kicker">Bring your appetite</p><h2>A place at our table.</h2><p>Plan your next meal with Yan Long in Phuket Old Town.</p><Link href="/reserve" className="btn btn-p">Request a table</Link></aside>
       </div>
     </article>
-    {related.length > 0 && <section className="blog-related container-maison" aria-labelledby="related-title"><div className="blog-section-heading"><h2 id="related-title">Keep <em>exploring.</em></h2><Link className="blog-read" href="/blog">All stories ↗</Link></div><BlogCards posts={related} /></section>}
+    {related.length > 0 && <section className="blog-related container-maison" aria-labelledby="related-title"><div className="blog-section-heading"><h2 id="related-title">Keep <em>exploring.</em></h2><Link className="blog-read" href="/blog">All stories</Link></div><BlogCards posts={related} /></section>}
   </div>;
 }

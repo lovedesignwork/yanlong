@@ -1,16 +1,11 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Rooms } from "@/components/Rooms";
 import { Reserve } from "@/components/Reserve";
 import { JsonLd } from "@/components/JsonLd";
 import { EditorialImage } from "@/components/EditorialImage";
 import { breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Private Dining & Rooms",
-  description:
-    "Four private rooms for business hosting, family reunions and celebrations. 3 Boutique Rooms (10 pax) and 1 Grand Room (50 pax) at Yan Long, Royal Phuket City Hotel.",
-  alternates: { canonical: "/rooms" },
-};
+export const metadata = pageMeta("/rooms");
 
 export default function RoomsPage() {
   return (
@@ -55,7 +50,7 @@ export default function RoomsPage() {
               margin: "0 auto",
             }}
           >
-            Four{" "}
+            Private{" "}
             <em
               style={{
                 fontStyle: "italic",
@@ -63,10 +58,10 @@ export default function RoomsPage() {
                 fontWeight: 400,
               }}
             >
-              rooms,
+              dining
             </em>
-            <br />
-            <span style={{ color: "var(--gold)" }}>one</span> kitchen.
+            {" "}<br />
+            in <span style={{ color: "var(--gold)" }}>Phuket Town.</span>
           </h1>
           <p
             style={{
@@ -79,9 +74,7 @@ export default function RoomsPage() {
               fontWeight: 300,
             }}
           >
-            Perfect for business hosting, family reunions and birthday celebrations.
-            Each room is dressed by the same hands and served by the same kitchen.
-            Private rooms are confirmed within two hours of request.
+            Plan a family dinner, birthday or Chinese banquet in Phuket Town. Choose a private room by party size and ask us about a menu for the whole table.
           </p>
 
           <div

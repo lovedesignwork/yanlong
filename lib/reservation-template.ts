@@ -132,11 +132,11 @@ export function reservationToHtml(d: ReservationData): string {
         <tr><td style="padding:48px 0 0 0">
           <table role="presentation" cellpadding="0" cellspacing="0">
             <tr><td style="background:#5b1e5a;padding:14px 26px">
-              <a href="mailto:${escape(d.email)}?subject=Re:%20Yan%20Long%20Reservation%20%E2%80%94%20${encodeURIComponent(dateLong)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Reply to Guest →</a>
+              <a href="mailto:${escape(d.email)}?subject=Re:%20Yan%20Long%20Reservation%20%E2%80%94%20${encodeURIComponent(dateLong)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Reply to Guest</a>
             </td>
             <td style="width:14px"></td>
             <td style="background:#aa8c30;padding:14px 26px">
-              <a href="tel:${escape(d.phone)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Call Guest →</a>
+              <a href="tel:${escape(d.phone)}" style="font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#f5efe3;text-decoration:none">Call Guest</a>
             </td></tr>
           </table>
         </td></tr>
@@ -182,8 +182,8 @@ export function reservationConfirmToText(d: ReservationData): string {
     "",
     `Dear ${d.fullName},`,
     "",
-    "Thank you for your reservation request at Yan Long. Our concierge will",
-    "confirm your booking by email or phone within two hours.",
+    "Thank you for your reservation request at Yan Long. Please wait for",
+    "the restaurant to confirm availability by email or phone.",
     "",
     "A copy of your request is below for your records.",
     "",
@@ -249,7 +249,7 @@ export function reservationConfirmToHtml(d: ReservationData): string {
             Thank you, <em style="color:#5b1e5a;font-style:italic">${escape(d.fullName)}</em>.
           </div>
           <p style="font-family:Georgia,serif;font-size:17px;line-height:1.65;color:#3b3530;margin:24px 0 0">
-            Your reservation request has been received. Our concierge will confirm your booking by email or phone <strong style="color:#5b1e5a">within two hours</strong>. A copy of your request is below for your records.
+            Your reservation request has been received. Please wait for the restaurant to confirm availability by email or phone. A copy of your request is below for your records.
           </p>
         </td></tr>
 

@@ -80,7 +80,7 @@ export function Collection({
             }}
           >
             {note ??
-              "From classic dim sum to slow-simmered broths and rich, savory stir-fries — and our signature Peking duck, the Best in Thailand. Six plates that hold the breadth of our kitchen."}
+              "Choose steamed shrimp dumplings for lunch, or share a roast and a whole fish at dinner. See our signature dishes and prices."}
 
           </p>
         </div>
@@ -97,7 +97,7 @@ export function Collection({
           {plates.map((p) => (
             <article
               key={p.no}
-              style={{ background: "var(--paper)", overflow: "hidden" }}
+              style={{ background: "var(--paper)" }}
             >
               <div
                 className="plate-img"
@@ -159,6 +159,7 @@ export function Collection({
                 >
                   {p.description}
                 </p>
+                <p className="price">฿{p.priceTHB.toLocaleString("en-US")}</p>
               </div>
             </article>
           ))}

@@ -7,13 +7,11 @@
 export const HOUSE = {
   brand: { en: "YAN LONG PHUKET" },
   tagline: "Food Well Told",
-  positioning: "Authentic Cantonese & The Best Peking Duck",
-  award: "★ Best Peking Duck in Thailand",
   phone: "061-172-9697",
   line: "@yanlong",
   address: {
-    line1: "154, Royal Phuket City Hotel · 1st Floor",
-    line2: "Phangnga Road, Mueang Phuket District",
+    line1: "Royal Phuket City Hotel · 1st Floor, Room 9",
+    line2: "154 Phang-Nga Road, Talat Yai, Phuket Town 83000",
   },
   hours: {
     daily: "Daily · 11:00 — 22:00",
@@ -31,12 +29,19 @@ export const NAV_LINKS = [
   { href: "/contact", label: "Contact" },
 ] as const;
 
+export function navigation(thai:boolean){
+  return thai ? [
+    {href:"/th",label:"หน้าแรก"},{href:"/th/menu",label:"เมนู"},
+    {href:"/th/dim-sum",label:"ติ่มซำ"},{href:"/th/atelier",label:"ครัวหยานหลง"},
+    {href:"/th/rooms",label:"ห้องส่วนตัว"},{href:"/th/contact",label:"ติดต่อ"}
+  ] : NAV_LINKS;
+}
+
 /**
  * Editorial stats — grounded in real Yan Long brand positioning.
  */
 export const STATS = [
-  { n: "★", label: "Best Peking Duck in Thailand" },
-  { n: "25", suffix: "+", label: "Years of culinary heritage" },
+  { n: "4", label: "Private dining rooms" },
   { n: "1", suffix: "ˢᵗ", label: "Floor · Royal Phuket City Hotel" },
   { n: "7", label: "Days a week · Open daily" },
 ] as const;
@@ -52,22 +57,17 @@ export type Plate = {
   badge?: string;
 };
 
-/**
- * Signature plates. Peking Duck leads — Yan Long's stated signature
- * ("Renowned for serving the Best Peking Duck in Thailand").
- * Other plates represent the six regional traditions on the menu.
- */
+
 export const SIGNATURE_PLATES: Plate[] = [
   {
     no: "№ 01",
     type: "Signature",
     title: "Peking Duck",
     description:
-      "Brined and air-dried for two days, then roasted to perfection — crispy skin, tender meat. The dish that earned us Best Peking Duck in Thailand.",
+      "Brined and air-dried for two days, then roasted to perfection — crispy skin, tender meat.",
     priceTHB: 1300,
     region: "Northern",
     image: "/images/NEW/Peking Duck.jpg",
-    badge: "★ Best in Thailand",
   },
   {
     no: "№ 02",

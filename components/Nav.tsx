@@ -1,9 +1,10 @@
+import { Language } from "./Language";
 import Link from "next/link";
 import Image from "next/image";
-import { NAV_LINKS } from "@/lib/content";
+import { navigation } from "@/lib/content";
 import { MobileMenu } from "@/components/MobileMenu";
 
-export function Nav() {
+export function Nav({thai=false}:{thai?:boolean}) {
   return (
     <nav
       style={{
@@ -22,14 +23,14 @@ export function Nav() {
         className="container-maison"
         style={{
           display: "grid",
-          gridTemplateColumns: "auto 1fr auto",
+          gridTemplateColumns: "minmax(0,auto) 1fr auto",
           alignItems: "center",
-          gap: 40,
+          gap: 12,
         }}
       >
         {/* ============ LEFT — LOGO ============ */}
         <Link
-          href="/"
+          href={thai?"/th":"/"}
           aria-label="Yan Long — Home"
           style={{
             display: "block",
@@ -44,7 +45,8 @@ export function Nav() {
             height={256}
             priority
             style={{
-              height: 48,
+              height: "auto",
+              maxWidth: "min(44vw,192px)",
               width: "auto",
               display: "block",
             }}
@@ -56,12 +58,12 @@ export function Nav() {
           className="nav-links"
           style={{
             display: "flex",
-            gap: 36,
+            gap: 21,
             justifyContent: "center",
             justifySelf: "center",
           }}
         >
-          {NAV_LINKS.map((l) => (
+          {navigation(thai).map((l) => (
             <Link
               key={l.href}
               href={l.href}
@@ -88,13 +90,14 @@ export function Nav() {
             justifyContent: "flex-end",
             justifySelf: "end",
             alignItems: "center",
-            gap: 20,
+            gap: 10,
           }}
         >
-          <Link href="/reserve" className="btn btn-p nav-reserve">
-            Reserve
+          <Language thai={thai}/>
+          <Link href={thai?"/th/reserve":"/reserve"} className="btn btn-p nav-reserve">
+            {thai?"จองโต๊ะ":"Reserve"}
           </Link>
-          <MobileMenu />
+          <MobileMenu thai={thai} />
         </div>
       </div>
 
