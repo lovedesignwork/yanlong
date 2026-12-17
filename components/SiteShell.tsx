@@ -1,3 +1,4 @@
+import WebsiteChat from "@/components/WebsiteChat";
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "@/app/globals.css";
@@ -68,6 +69,7 @@ export function SiteShell({
         <Nav thai={thai} />
         <main>{children}</main>
         <Footer thai={thai} />
+        <WebsiteChat thai={thai} />
         <GoogleAnalytics />
       </body>
     </html>
