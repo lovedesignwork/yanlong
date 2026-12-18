@@ -40,8 +40,8 @@ export default function WebsiteChat({ thai }: { thai: boolean }) {
       showUnreadMessagesDialog: false,
       welcomeTitle: "Yan Long Phuket",
       welcomeDescription: thai
-        ? "สอบถามลิซ่าเรื่องติ่มซำ เมนูแนะนำ หรือห้องอาหารส่วนตัวได้เลยค่ะ"
-        : "Ask Lisa about dim sum, signature dishes or private dining.",
+        ? "สอบถาม Siriya (New) เรื่องติ่มซำ เมนูแนะนำ หรือห้องอาหารส่วนตัวได้เลยค่ะ"
+        : "Ask Siriya (New) about dim sum, signature dishes or private dining.",
       darkMode: "light",
       hideMessageBubble: false,
       enableEndConversation: true,
